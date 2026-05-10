@@ -1,16 +1,28 @@
-## Hi there 👋
-
 <!--
-**diniydayana/diniydayana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Diniy 👋
 
-Here are some ideas to get you started:
+## 🌟 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+🎓 Statistics Student  
+💻 Passionate about programming and data analytics  
+📚 Currently learning Python, SQL, R and Machine Learning  
+🚀 Building projects and improving every day
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+- Python
+- SQL
+- R
+
+### Tools & Technologies
+- GitHub
+- SQL Server
+- VS Code
+- Jupyter Notebook
+- Excel 
+- Tableau
+
 -->
