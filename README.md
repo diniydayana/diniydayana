@@ -1,4 +1,3 @@
-<--
 # Hi there, I'm Diniy 👋
 
 ## 🌟 About Me
@@ -25,4 +24,3 @@
 - Excel 
 - Tableau
 
--->
